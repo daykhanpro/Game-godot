@@ -2,8 +2,8 @@ name: Android build
 on: [push, workflow_dispatch]
 
 env:
-  V: "4.5-stable"
-  T: "4.5.stable"
+  V: "4.7-stable"
+  T: "4.7.stable"
 
 jobs:
   build:
@@ -30,7 +30,7 @@ jobs:
       - name: Android SDK
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager \
-            "platforms;android-36" "build-tools;36.0.0" || true
+            "platforms;android-36" "build-tools;36.1.0" || true
 
       - name: Gradle sablony we sazlamalar
         run: |
